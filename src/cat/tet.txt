@@ -1,0 +1,127 @@
+ is 1
+ is 2
+ is 3
+ is 4
+ is 5
+ is 6
+ is 7
+ is 8
+ is 9
+ is 10
+  is 11
+  is 12
+ is 13
+  is 14
+  is 15
+  is 16
+  is 17
+  is 18
+  is 19
+  is 20
+  is 21
+  is 22
+  is 23
+  is 24
+  is 25
+  is 26
+  is 27
+  is 28
+  is 29
+  is 30
+  is 31
+   is 32
+   ! is 33
+   " is 34
+   # is 35
+   $ is 36
+   % is 37
+   & is 38
+   ' is 39
+   ( is 40
+   ) is 41
+   * is 42
+   + is 43
+   , is 44
+   - is 45
+   . is 46
+   / is 47
+   0 is 48
+   1 is 49
+   2 is 50
+   3 is 51
+   4 is 52
+   5 is 53
+   6 is 54
+   7 is 55
+   8 is 56
+   9 is 57
+   : is 58
+   ; is 59
+   < is 60
+   = is 61
+   > is 62
+   ? is 63
+   @ is 64
+   A is 65
+   B is 66
+   C is 67
+   D is 68
+   E is 69
+   F is 70
+   G is 71
+   H is 72
+   I is 73
+   J is 74
+   K is 75
+   L is 76
+   M is 77
+   N is 78
+   O is 79
+   P is 80
+   Q is 81
+   R is 82
+   S is 83
+   T is 84
+   U is 85
+   V is 86
+   W is 87
+   X is 88
+   Y is 89
+   Z is 90
+   [ is 91
+   \ is 92
+   ] is 93
+   ^ is 94
+   _ is 95
+   ` is 96
+   a is 97
+   b is 98
+   c is 99
+   d is 100
+   e is 101
+   f is 102
+   g is 103
+   h is 104
+   i is 105
+   j is 106
+   k is 107
+   l is 108
+   m is 109
+   n is 110
+   o is 111
+   p is 112
+   q is 113
+   r is 114
+   s is 115
+   t is 116
+   u is 117
+   v is 118
+   w is 119
+   x is 120
+   y is 121
+   z is 122
+   { is 123
+   | is 124
+   } is 125
+   ~ is 126
+    is 127
